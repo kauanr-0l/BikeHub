@@ -1,0 +1,100 @@
+/* RESET básico */
+body {
+  margin: 0; /* remove margem padrão */
+  font-family: Arial; /* fonte */
+  background: #f5f5f5; /* fundo */
+}
+
+/* HEADER */
+.header {
+  display: flex; 
+  /* deixa itens lado a lado */
+
+  justify-content: space-between; 
+  /* separa logo e menu */
+
+  align-items: center; 
+  /* alinha vertical */
+
+  padding: 20px;
+  background: black;
+  color: white;
+}
+
+/* MENU */
+.menu {
+  display: flex; 
+  /* links lado a lado */
+
+  list-style: none; 
+  /* remove bolinhas */
+
+  gap: 20px;
+}
+
+.menu a {
+  color: white;
+  text-decoration: none;
+}
+
+/* HERO (banner principal) */
+.hero {
+  height: 300px;
+
+  background: url('https://via.placeholder.com/1200x300') no-repeat center;
+  /* imagem de fundo */
+
+  background-size: cover;
+  /* cobre toda área */
+
+  display: flex;
+  align-items: center;
+  justify-content: center;
+
+  color: white;
+}
+
+/* TEXTO DO HERO */
+.hero-text {
+  text-align: center;
+}
+
+/* BOTÃO */
+button {
+  padding: 10px 20px;
+  border: none;
+  background: red;
+  color: white;
+  cursor: pointer;
+}
+
+/* PRODUTOS */
+.produtos {
+  padding: 40px;
+}
+
+/* GRID DE PRODUTOS */
+.grid {
+  display: grid;
+
+  grid-template-columns: repeat(3, 1fr);
+  /* 3 colunas iguais */
+
+  gap: 20px;
+}
+
+/* CARD */
+.card {
+  background: white;
+  padding: 20px;
+  text-align: center;
+
+  border-radius: 10px;
+
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+
+/* IMAGEM */
+.card img {
+  width: 100%;
+}

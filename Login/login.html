@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>login - BikeHub</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+   <div class="login-container">
+    
+    <h1>Bike Hub</h1>
+    <p>Faça login para continuar</p>
+
+   <form onsubmit="irParaCompras(event)">
+  <input type="text" placeholder="Usuário" required>
+  <input type="password" placeholder="Senha" required>
+
+  <button type="submit">Entrar</button>
+</form>
+
+<script>
+function irParaCompras(event) {
+  event.preventDefault();
+
+  window.location.href = "../tela_de_compra/compra.html";
+}
+</script>
+
+</body>
+</html>

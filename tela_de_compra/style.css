@@ -1,40 +1,36 @@
 /* RESET básico */
 body {
-  margin: 0; /* remove margem padrão */
-  font-family: Arial; /* fonte */
-  background: #f5f5f5; /* fundo */
+  margin: 0;
+  font-family: Arial, sans-serif;
+  background: linear-gradient(135deg, #1e1e2f, #3a3a5f);
+  color: white;
 }
 
 /* HEADER */
 .header {
-  display: flex; 
-  /* deixa itens lado a lado */
-
-  justify-content: space-between; 
-  /* separa logo e menu */
-
-  align-items: center; 
-  /* alinha vertical */
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
 
   padding: 20px;
-  background: black;
-  color: white;
+  background: rgba(0, 0, 0, 0.7);
 }
 
 /* MENU */
 .menu {
-  display: flex; 
-  /* links lado a lado */
-
-  list-style: none; 
-  /* remove bolinhas */
-
+  display: flex;
+  list-style: none;
   gap: 20px;
 }
 
 .menu a {
   color: white;
   text-decoration: none;
+  transition: 0.3s;
+}
+
+.menu a:hover {
+  color: #ff6600;
 }
 
 /* HERO (banner principal) */
@@ -42,20 +38,27 @@ body {
   height: 300px;
 
   background: url('https://via.placeholder.com/1200x300') no-repeat center;
-  /* imagem de fundo */
-
   background-size: cover;
-  /* cobre toda área */
 
   display: flex;
   align-items: center;
   justify-content: center;
 
-  color: white;
+  position: relative;
+}
+
+/* camada escura */
+.hero::before {
+  content: "";
+  position: absolute;
+  width: 100%;
+  height: 100%;
+  background: rgba(0,0,0,0.5);
 }
 
 /* TEXTO DO HERO */
 .hero-text {
+  position: relative;
   text-align: center;
 }
 
@@ -63,9 +66,15 @@ body {
 button {
   padding: 10px 20px;
   border: none;
-  background: red;
+  background: #ff6600;
   color: white;
   cursor: pointer;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+button:hover {
+  background: #e65c00;
 }
 
 /* PRODUTOS */
@@ -76,10 +85,7 @@ button {
 /* GRID DE PRODUTOS */
 .grid {
   display: grid;
-
   grid-template-columns: repeat(3, 1fr);
-  /* 3 colunas iguais */
-
   gap: 20px;
 }
 
@@ -89,12 +95,19 @@ button {
   padding: 20px;
   text-align: center;
 
-  border-radius: 10px;
+  border-radius: 15px;
 
-  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+  color: black;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: translateY(-5px);
 }
 
 /* IMAGEM */
 .card img {
   width: 100%;
+  border-radius: 10px;
 }
